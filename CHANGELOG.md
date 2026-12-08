@@ -1,5 +1,11 @@
 # FastCraft Datapack Changelog
 
+## v3.1.0-mc26.4 - 2026/2026/12/09
+
+### Added
+
+- Minecraft 26.4 (Deep Freeze) support
+
 ## v3.0.0-mc26.3 - 2026/09/30
 
 ### Added
